@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Nigel, UI/UX designer and developer based in Zimbabwe.">
+    <title>Nigel | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/9de63a83cf.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">Nigel<span>.</span></a>
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>UI/UX Designer</p>
+                <h1>Hi, I'm <span>Nigel</span><br>from Zimbabwe</h1>
+           </div>
+        </div>
+    </div>
+    <!-- -----------about--------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png" alt="Portrait of Nigel Matiza">
+                    </div>
+                    <div class="about-col-2">
+                        <h1 class="sub-title">About Me</h1>
+                        <p>I'm a UI/UX designer based in Zimbabwe, focused on creating clear, user-friendly web and app experiences. I enjoy turning ideas into practical digital products and continually developing my design and web development skills.</p>
+
+                         <div class="tab-titles" role="tablist" aria-label="About me details">
+                             <button type="button" class="tab-links active-link" id="tab-skills" role="tab" aria-controls="skills" aria-selected="true" tabindex="0" onclick="opentab(event, 'skills')">Skills</button>
+                             <button type="button" class="tab-links" id="tab-experience" role="tab" aria-controls="experience" aria-selected="false" tabindex="-1" onclick="opentab(event, 'experience')">Experience</button>
+                             <button type="button" class="tab-links" id="tab-education" role="tab" aria-controls="education" aria-selected="false" tabindex="-1" onclick="opentab(event, 'education')">Education</button>
+                              
+                        </div>
+                        <div class="tab-contents active-tab" id="skills" role="tabpanel" aria-labelledby="tab-skills" tabindex="0">
+                            <ul>
+                                <li><span>UI/UX</span><br>Designing Web/App Interfaces</li>
+                                <li><span>Web Development</span><br>Web app development</li>
+                                <li><span>App Development</span><br>Building Android and iOS Apps</li>
+                            </ul>
+                          </div>
+                           <div class="tab-contents" id="experience" role="tabpanel" aria-labelledby="tab-experience" tabindex="0">
+                             <ul>
+                                <li><span>2021 - Current</span><br>UI/UX Design Training at ET
+                                Institute</li>
+                                <li><span>2019 - 2021</span><br>Team lead at StarApp LLC.</li>
+                                <li><span>2017 - 2019</span><br>UI/UX Design Executive at Coin
+                                Digital Ltd.</li>
+                                <li><span>2016 - 2017</span><br>Internship at ekart eCommerce.</li>
+                            </ul>
+                        </div>
+                           <div class="tab-contents" id="education" role="tabpanel" aria-labelledby="tab-education" tabindex="0">
+                            <ul>
+                                <li><span>2016</span><br>UI/UX Design Training at ET Institute</li>
+                                <li><span>2016</span><br>MBA from MIT Bangalore</li>
+                                <li><span>2014</span><br>BBA from ISM Bangalore</li>
+                            </ul>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+         </div>
+<!-- ----------------------services---------- -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                <h2>Web Design</h2>
+                <p>Responsive websites with clear layouts and accessible interactions, designed to work across devices.</p>
+             </div>
+             <div>
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                <h2>UI/UX Design</h2>
+                <p>Intuitive interfaces and prototypes that help people navigate digital products with ease.</p>
+            </div>
+             <div>
+                <i class="fa-brands fa-app-store" aria-hidden="true"></i>
+                <h2>App Design</h2>
+                <p>Thoughtful mobile app screens and flows that make everyday tasks simple and clear.</p>
+            </div>
+     </div>
+</div>
+</div>
+<!-- ------------portfolio-------- -->
+ <div id="portfolio">
+    <div class="container">
+         <h1 class="sub-title">My work</h1>
+         <div class="work-list">
+            <div class="work">
+                <img src="images/work-1.png" alt="Social media app project">
+                <div class="layer">
+                    <h3>Social Media App</h3>
+                    <p>The app connects you to talented people around the world.
+                    Download it from play store</p>
+                </div>
+            </div>
+              <div class="work">
+                <img src="images/work-2.png" alt="Music app project">
+                <div class="layer">
+                    <h3>Music App</h3>
+                    <p>The app connects you to talented people around the world.
+                    Download it from play store</p>
+              </div>
+              </div>
+             <div class="work">
+                <img src="images/work-3.png" alt="Online shopping app project">
+                <div class="layer">
+                    <h3>Online Shopping App</h3>
+                    <p>The app connects you to talented people around the world.
+                    Download it from play store</p>
+               </div>
+          </div>
+      </div>
+      </div>
+    </div>
+<!-- ------------contact-------- -->
+ <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane" aria-hidden="true"></i><a href="mailto:nigelmatiza@gmail.com">nigelmatiza@gmail.com</a></p>
+                <p><i class="fa-solid fa-square-phone" aria-hidden="true"></i><a href="tel:0780810312">0780810312</a></p>
+                <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form id="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" aria-label="Your name" required>
+                    <input type="email" name="email" placeholder="Your Email" aria-label="Your email" required>
+                    <textarea name="message" rows="6" placeholder="Your Message" aria-label="Your message" required></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copy-right">
+        <p>Copyright &copy; 2026 Nigel Matiza.</p>
+    </div>
+ </div>
+
+
+
+    <script>
+
+        const tabLinks = document.querySelectorAll("#about .tab-links");
+        const tabContents = document.querySelectorAll("#about .tab-contents");
+
+        function opentab(event, tabName){
+            for(const tabLink of tabLinks){
+                tabLink.classList.remove("active-link");
+                tabLink.setAttribute("aria-selected", "false");
+                tabLink.tabIndex = -1;
+            }
+            for(const tabContent of tabContents){
+                tabContent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            event.currentTarget.setAttribute("aria-selected", "true");
+            event.currentTarget.tabIndex = 0;
+            document.getElementById(tabName).classList.add("active-tab");
+        }
+
+        tabLinks.forEach((tabLink, index) => {
+            tabLink.addEventListener("keydown", function(event){
+                let nextIndex;
+                if(event.key === "ArrowRight"){
+                    nextIndex = (index + 1) % tabLinks.length;
+                }else if(event.key === "ArrowLeft"){
+                    nextIndex = (index - 1 + tabLinks.length) % tabLinks.length;
+                }else if(event.key === "Home"){
+                    nextIndex = 0;
+                }else if(event.key === "End"){
+                    nextIndex = tabLinks.length - 1;
+                }else{
+                    return;
+                }
+                event.preventDefault();
+                tabLinks[nextIndex].focus();
+                tabLinks[nextIndex].click();
+            });
+        });
+
+        document.getElementById("contact-form").addEventListener("submit", function(event){
+            event.preventDefault();
+            const formData = new FormData(event.currentTarget);
+            const subject = encodeURIComponent(`Portfolio inquiry from ${formData.get("name")}`);
+            const body = encodeURIComponent(
+                `Name: ${formData.get("name")}\nEmail: ${formData.get("email")}\n\n${formData.get("message")}`
+            );
+            window.location.href = `mailto:nigelmatiza@gmail.com?subject=${subject}&body=${body}`;
+        });
+    </script>
+            
+    
+    
+</body>
+</html>
